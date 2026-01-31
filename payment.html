@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+    <header class="heads">
+        <div>
+        <p>Fashion World</p>
+        </div>
+        <div class="lists">
+             <a href="home.html">  <p>Home</p></a>
+          <a href="categories.html">  <p>Categories</p></a>
+          <a href="aboutus.html">  <p>About Us</p></a>
+          <a href="contact.html">  <p>Contact</p></a>
+          <a href="cart.html">  <img src="images/Screenshot 2026-01-28 153624.png"></a>
+            <img src="images/Screenshot 2026-01-28 153642.png" id="openWelcome">
+            <div>
+                <button id="openLogin">Login</button>
+
+            </div>
+        </div>
+    </header>
+
+<h2 class="title">Checkout</h2>
+
+  <!-- Progress Steps -->
+  <div class="steps">
+    <div class="step active">1 Shipping</div>
+    <hr style="width: 100px;border: 2px solid salmon;">
+    <div class="step">2 Payment</div>
+    <hr style="width: 100px;border: 2px solid salmon;">
+    <div class="step">3 Confirm</div>
+  </div>
+
+  <div class="checkout-container">
+
+    <!-- Left Form Section -->
+    <div class="form-section">
+
+      <h3>Delivery Information</h3>
+
+      <form>
+
+        <div class="row">
+          <div class="input-box">
+            <label>First Name</label>
+            <input type="text" required>
+          </div>
+
+          <div class="input-box">
+            <label>Last Name</label>
+            <input type="text" required>
+          </div>
+        </div>
+
+        <div class="input-box">
+          <label>Email Address</label>
+          <input type="email" required>
+        </div>
+
+        <div class="input-box">
+          <label>Phone Number</label>
+          <input type="text" required>
+        </div>
+
+        <div class="input-box">
+          <label>Street Address</label>
+          <input type="text" required>
+        </div>
+
+        <div class="row">
+          <div class="input-box">
+            <label>City</label>
+            <input type="text" required>
+          </div>
+
+          <div class="input-box">
+            <label>State / Province</label>
+            <input type="text" required>
+          </div>
+
+          <div class="input-box">
+            <label>ZIP / Postal Code</label>
+            <input type="text" required>
+          </div>
+        </div>
+
+        <div class="input-box">
+          <label>Country</label>
+          <input type="text" required>
+        </div>
+
+      
+
+<h3>Payment Options</h3>
+
+<div class="radio-group">
+
+  <div class="payment-option">
+    <input type="radio" name="pay" id="card" required>
+    <label for="card">
+      <img src="images/Screenshot 2026-01-29 114632.png">
+      <span>Card</span>
+    </label>
+  </div>
+
+  <div class="payment-option">
+    <input type="radio" name="pay" id="upi" required>
+    <label for="upi">
+      <img src="images/Screenshot 2026-01-29 114645.png">
+      <span>UPI</span>
+    </label>
+  </div>
+
+  <div class="payment-option">
+    <input type="radio" name="pay" id="netbank" required>
+    <label for="netbank">
+      <img src="images/Screenshot 2026-01-29 114654.png">
+      <span>Netbanking</span>
+    </label>
+  </div>
+
+</div>
+
+
+        <!-- Promo Code -->
+        <h3>Promo Code</h3>
+        <div class="promo">
+          <input type="text" placeholder="Enter promo code">
+          <button type="button">Apply</button>
+        </div>
+
+        <!-- Button -->
+     <button  class="pay-btn"><a href="paymentone.html">
+   Continue to Payment</a>
+</button>
+
+      </form>
+    </div>
+
+    <!-- Right Order Summary -->
+    <div class="summary-section">
+
+      <h3>Order Summary</h3>
+
+      <div class="product">
+        <img src="images/Screenshot 2026-01-29 113556.png">
+        <div>
+          <p><b>Product Name 1</b></p>
+          <small>Quantity: 1</small>
+        </div>
+        <span>$29.99</span>
+      </div>
+
+      <div class="product">
+        <img src="images/Screenshot 2026-01-29 113609.png">
+        <div>
+          <p><b>Product Name 2</b></p>
+          <small>Quantity: 2</small>
+        </div>
+        <span>$49.98</span>
+      </div>
+
+      <hr>
+
+      <p class="price-line">Subtotal <span>$79.97</span></p>
+      <p class="price-line">Shipping <span>$5.00</span></p>
+      <p class="total">Total <span>$84.97</span></p>
+
+    </div>
+
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer>
+    <div>
+        <h2>LUXE</h2>
+        <p>Premium fashion for the modern<br>connoisseur.Elevate your style<br>with our curated collections.</p>
+        <img src="images/Screenshot 2026-01-28 183226.png">
+    </div>
+    <div>
+        <h2>Shop</h2>
+        <p>Women</p>
+        <p>Men</p>
+        <p>Accessories</p>
+        <p>New Arrivals</p>
+        <p>Sale</p>
+    </div>
+    <div>
+         <h2>Help</h2>
+        <p>Customer Service</p>
+        <p>My Account</p>
+        <p>Find a Store</p>
+        <p>Shipping & Returns</p>
+        <p>FAQ</p>
+    </div>
+    <div>
+         <h2>About</h2>
+        <p>Our Story</p>
+        <p>Careers</p>
+        <p>Corporate Responsibility</p>
+        <p>Press</p>
+    </div>
+</footer>
+
+<script>
+
+  const form = document.querySelector("form");
+
+  form.addEventListener("submit", function (event) {
+
+    // check form validity
+    if (!form.checkValidity()) {
+      event.preventDefault(); // stop submission
+      alert("⚠️ Please fill all the details before continuing!");
+    }
+  });
+
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+    <header class="heads">
+        <div>
+        <p>Fashion World</p>
+        </div>
+        <div class="lists">
+            <a href="home.html">  <p>Home</p></a>
+          <a href="categories.html">  <p>Categories</p></a>
+          <a href="aboutus.html">  <p>About Us</p></a>
+          <a href="contact.html">  <p>Contact</p></a>
+          <a href="cart.html">  <img src="images/Screenshot 2026-01-28 153624.png"></a>
+            <img src="images/Screenshot 2026-01-28 153642.png" id="openWelcome">
+            <div>
+                <button id="openLogin">Login</button>
+
+            </div>
+        </div>
+    </header>
+
+
+
+
+<h1 style="text-align: center;">Shopping Cart</h1>
+
+<h3>Your Cart</h3>
+<section class="phones">
+<div>
+    <img src="images/Screenshot 2026-01-29 104952.png">
+</div>
+<div>
+    <h3>Wireless Headphones</h3>
+    <p>Black,Noise Cancelling</p>
+    <div class="noise">
+    <!-- <table>
+        <td>-</td>
+        <td>1</td>
+        <td>+</td>
+    </table> -->
+    <div class="qty-box">
+    <button class="minus">-</button>
+    <span class="qty">1</span>
+    <button class="plus">+</button>
+</div>
+
+    <img src="images/icons8-remove-20.png">
+    </div>
+</div>
+
+<div>
+    <h3>$199.98</h3>
+</div>
+<div class="price">
+    <h3 style="text-align: center;">Price Breakdown</h3>
+    <div class="subtotal">
+       <p> Subtotal</p>
+       <p>$628.95</p>
+    </div>
+    <div class="subtotal">
+        <p>Tax(8%)</p>
+        <p>$50.32</p>
+    </div>
+    <div class="subtotal">
+        <p>Shipping</p>
+        <p>$15.00</p>
+    </div>
+    <hr>
+    <div class="subtotal">
+        <h3>Total</h3>
+        <h3>$694.27</h3>
+    </div>
+</div>
+</section>
+
+
+<section class="phonesone">
+<div class="crops">
+    <img src="images/Screenshot 2026-01-29 104952.png">
+</div>
+<div>
+    <h3>Wireless Headphones</h3>
+    <p>Black,Noise Cancelling</p>
+    <div class="noise">
+    <!-- <table>
+        <td>-</td>
+        <td>1</td>
+        <td>+</td>
+    </table> -->
+    <div class="qty-box">
+    <button class="minus">-</button>
+    <span class="qty">1</span>
+    <button class="plus">+</button>
+</div>
+    <img src="images/icons8-remove-20.png">
+    </div>
+</div>
+
+<div>
+    <h3>$199.98</h3>
+</div>
+<div>
+</div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="welcome-overlay" id="welcomeOverlay">
+
+  <div class="welcome-box">
+
+    
+    <span class="close-welcome" onclick="closeWelcome()">×</span>
+
+    <!-- Heading -->
+    <h1>Welcome to</h1>
+    <h3>Luxury Fashion World</h3>
+
+    <p class="subtext" >Please Enter Your Mobile Number</p>
+
+    <!-- Input Box -->
+    <div class="mobile-input">
+      <span>+91</span>
+      <input type="text" id="mobileNumber" placeholder="Mobile number">
+    </div>
+
+    <!-- Email Option -->
+    <p class="email-link">Use E-Mail</p>
+
+    <!-- Captcha Text -->
+    <p class="captcha-text">
+      This site is protected by reCAPTCHA and the Google
+      <a href="#">Privacy Policy</a> and
+      <a href="#">Terms of Service</a> apply.
+      <br>
+      On Clicking Continue, I agree to
+      <a href="#">Terms of Service</a> &
+      <a href="#">Privacy Policy</a>
+    </p>
+
+    <!-- Continue Button -->
+    <button class="continue-btn" onclick="goHome()">Continue</button>
+
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer>
+    <div>
+        <h2>LUXE</h2>
+        <p>Premium fashion for the modern<br>connoisseur.Elevate your style<br>with our curated collections.</p>
+        <img src="images/Screenshot 2026-01-28 183226.png">
+    </div>
+    <div>
+        <h2>Shop</h2>
+        <p>Women</p>
+        <p>Men</p>
+        <p>Accessories</p>
+        <p>New Arrivals</p>
+        <p>Sale</p>
+    </div>
+    <div>
+         <h2>Help</h2>
+        <p>Customer Service</p>
+        <p>My Account</p>
+        <p>Find a Store</p>
+        <p>Shipping & Returns</p>
+        <p>FAQ</p>
+    </div>
+    <div>
+         <h2>About</h2>
+        <p>Our Story</p>
+        <p>Careers</p>
+        <p>Corporate Responsibility</p>
+        <p>Press</p>
+    </div>
+</footer>
+
+<script>
+  let qty = 1;
+
+  const qtyDisplay = document.querySelector(".qty");
+  const plusBtn = document.querySelector(".plus");
+  const minusBtn = document.querySelector(".minus");
+
+  // Increase
+  plusBtn.addEventListener("click", () => {
+    qty++;
+    qtyDisplay.textContent = qty;
+  });
+
+  // Decrease
+  minusBtn.addEventListener("click", () => {
+    if (qty > 1) {
+      qty--;
+      qtyDisplay.textContent = qty;
+    }
+  });
+
+
+    const openWelcomeBtn = document.getElementById("openWelcome");
+const welcomeOverlay = document.getElementById("welcomeOverlay");
+
+openWelcomeBtn.addEventListener("click", () => {
+  welcomeOverlay.style.display = "flex";
+});
+
+function closeWelcome() {
+  welcomeOverlay.style.display = "none";
+}
+
+function goHome() {
+  let mobile = document.getElementById("mobileNumber").value;
+
+  // Validation
+  if (mobile === "") {
+    alert("Please enter your mobile number!");
+  } 
+  else if (mobile.length < 10) {
+    alert("Please enter a valid 10-digit number!");
+  } 
+  else {
+    // Redirect to Home Page
+    window.location.href = "home.html";
+  }
+}
+
+
+</script>
+
+</body>
+</html>

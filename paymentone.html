@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+    <header class="heads">
+        <div>
+        <p>Fashion World</p>
+        </div>
+        <div class="lists">
+            <a href="home.html">  <p>Home</p></a>
+          <a href="categories.html">  <p>Categories</p></a>
+          <a href="aboutus.html">  <p>About Us</p></a>
+          <a href="contact.html">  <p>Contact</p></a>
+          <a href="cart.html">  <img src="images/Screenshot 2026-01-28 153624.png"></a>
+            <img src="images/Screenshot 2026-01-28 153642.png" id="openWelcome">
+            <div>
+                <button id="openLogin">Login</button>
+
+            </div>
+        </div>
+    </header>
+
+
+<div class="steps">
+    <div class="step active">
+      <span class="circle">1</span>
+      <span class="text">Shipping</span>
+    </div>
+    <div class="line active-line"></div>
+
+    <div class="step active">
+      <span class="circle">2</span>
+      <span class="text">Payment</span>
+    </div>
+    <div class="line"></div>
+
+    <div class="step">
+      <span class="circle gray">3</span>
+      <span class="text gray-text">Confirm</span>
+    </div>
+  </div>
+
+  <!-- Main Box -->
+  <div class="container">
+    <h2>Payment details</h2>
+
+    <div class="payment-box">
+
+      <!-- Left Side -->
+      <div class="left">
+        <div class="card">
+          <div class="chip"></div>
+          <p class="card-number">9047 9485 2593 6046</p>
+          <p class="card-name">GAYATHRI S</p>
+          <p class="card-exp">12/30</p>
+        </div>
+
+        <div class="amount">
+          <p class="label">Payment amount</p>
+          <p class="price">Rs.460</p>
+        </div>
+      </div>
+
+      <!-- Right Side -->
+      <div class="right">
+        <div class="form-group">
+          <label>Card holder name</label>
+          <input type="text" id="cards">
+        </div>
+
+        <div class="form-group">
+          <label>Card Number</label>
+          <input type="text" id="cardone">
+        </div>
+
+        <div class="row">
+          <div class="form-group small">
+            <label>Expiry date</label>
+            <input type="text" id="cardtwo" >
+          </div>
+
+          <div class="form-group small">
+            <label>CVV</label>
+            <input type="text" id="cardthree">
+          </div>
+        </div>
+
+        <div class="buttons">
+         <a href="payment.html"> <button class="btn cancel">Cancel</button></a>
+        <a href="paymentwo.html">  <button class="btn pay">Pay Now</button></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="back-btn">
+      <button>← Back</button>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <footer>
+    <div>
+        <h2>LUXE</h2>
+        <p>Premium fashion for the modern<br>connoisseur.Elevate your style<br>with our curated collections.</p>
+        <img src="images/Screenshot 2026-01-28 183226.png">
+    </div>
+    <div>
+        <h2>Shop</h2>
+        <p>Women</p>
+        <p>Men</p>
+        <p>Accessories</p>
+        <p>New Arrivals</p>
+        <p>Sale</p>
+    </div>
+    <div>
+         <h2>Help</h2>
+        <p>Customer Service</p>
+        <p>My Account</p>
+        <p>Find a Store</p>
+        <p>Shipping & Returns</p>
+        <p>FAQ</p>
+    </div>
+    <div>
+         <h2>About</h2>
+        <p>Our Story</p>
+        <p>Careers</p>
+        <p>Corporate Responsibility</p>
+        <p>Press</p>
+    </div>
+</footer>
+
+
+<script>
+  const one= document.getElementById("cards");
+  one.addEventListener("click",function(){
+    one.value = "GAYATHRI S";
+  })
+
+   const two= document.getElementById("cardone");
+  two.addEventListener("click",function(){
+    two.value = "1234 6568 2587 3264";
+  })
+
+   const three= document.getElementById("cardtwo");
+  three.addEventListener("click",function(){
+    three.value = "12/30";
+  })
+
+   const four= document.getElementById("cardthree");
+  four.addEventListener("click",function(){
+    four.value = "2345";
+  })
+</script>
+</body>
+</html>

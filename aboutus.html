@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+    <header class="heads">
+        <div>
+        <p>Fashion World</p>
+        </div>
+        <div class="lists">
+             <a href="home.html">  <p>Home</p></a>
+          <a href="categories.html">  <p>Categories</p></a>
+          <a href="aboutus.html">  <p>About Us</p></a>
+          <a href="contact.html">  <p>Contact</p></a>
+          <a href="cart.html">  <img src="images/Screenshot 2026-01-28 153624.png"></a>
+            <img src="images/Screenshot 2026-01-28 153642.png" id="openWelcome">
+            <div>
+                <button id="openLogin">Login</button>
+
+            </div>
+        </div>
+    </header>
+
+<h2 style="text-align: center;">About Us</h2>
+
+<div class="quality">
+    <img src="images/Screenshot 2026-01-28 220553.png">
+</div>
+<div class="brand">
+    <p>We are a modern fashion brand focused on creating stylish, comfortable, and high-quality clothing for everyday life. Our goal is to offer designs that are both trendy and timeless, giving customers confidence in every outfit they wear.</p>
+    <p>We believe in using good materials, sustainable practices, and thoughtful craftsmanship. Every piece we create is made with attention to detail and a passion for fashion.</p>
+    <p>Our team brings together creativity, experience, and fresh ideas to deliver the best for our customers. We’re committed to offering a smooth shopping experience and products that inspire your personal style.</p>
+    <p>Thank you for being a part of our journey. Together, we continue to shape a better and more stylish future.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="welcome-overlay" id="welcomeOverlay">
+
+  <div class="welcome-box">
+
+    
+    <span class="close-welcome" onclick="closeWelcome()">×</span>
+
+    <!-- Heading -->
+    <h1>Welcome to</h1>
+    <h3>Luxury Fashion World</h3>
+
+    <p class="subtext" >Please Enter Your Mobile Number</p>
+
+    <!-- Input Box -->
+    <div class="mobile-input">
+      <span>+91</span>
+      <input type="text" id="mobileNumber" placeholder="Mobile number">
+    </div>
+
+    <!-- Email Option -->
+    <p class="email-link">Use E-Mail</p>
+
+    <!-- Captcha Text -->
+    <p class="captcha-text">
+      This site is protected by reCAPTCHA and the Google
+      <a href="#">Privacy Policy</a> and
+      <a href="#">Terms of Service</a> apply.
+      <br>
+      On Clicking Continue, I agree to
+      <a href="#">Terms of Service</a> &
+      <a href="#">Privacy Policy</a>
+    </p>
+
+    <!-- Continue Button -->
+    <button class="continue-btn" onclick="goHome()">Continue</button>
+
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <footer>
+    <div>
+        <h2>LUXE</h2>
+        <p>Premium fashion for the modern<br>connoisseur.Elevate your style<br>with our curated collections.</p>
+        <img src="images/Screenshot 2026-01-28 183226.png">
+    </div>
+    <div>
+        <h2>Shop</h2>
+        <p>Women</p>
+        <p>Men</p>
+        <p>Accessories</p>
+        <p>New Arrivals</p>
+        <p>Sale</p>
+    </div>
+    <div>
+         <h2>Help</h2>
+        <p>Customer Service</p>
+        <p>My Account</p>
+        <p>Find a Store</p>
+        <p>Shipping & Returns</p>
+        <p>FAQ</p>
+    </div>
+    <div>
+         <h2>About</h2>
+        <p>Our Story</p>
+        <p>Careers</p>
+        <p>Corporate Responsibility</p>
+        <p>Press</p>
+    </div>
+</footer>
+
+<script>
+
+    
+    const openWelcomeBtn = document.getElementById("openWelcome");
+const welcomeOverlay = document.getElementById("welcomeOverlay");
+
+openWelcomeBtn.addEventListener("click", () => {
+  welcomeOverlay.style.display = "flex";
+});
+
+function closeWelcome() {
+  welcomeOverlay.style.display = "none";
+}
+
+function goHome() {
+  let mobile = document.getElementById("mobileNumber").value;
+
+  // Validation
+  if (mobile === "") {
+    alert("Please enter your mobile number!");
+  } 
+  else if (mobile.length < 10) {
+    alert("Please enter a valid 10-digit number!");
+  } 
+  else {
+    // Redirect to Home Page
+    window.location.href = "home.html";
+  }
+}
+
+</script>
+</body>
+</html>

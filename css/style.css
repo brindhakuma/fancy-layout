@@ -1,0 +1,1670 @@
+body{
+    max-width: 1500px;
+    margin: 0 auto;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.heads{
+    display: flex;
+    justify-content: space-between;
+    font-size: large;
+    background-color: rgb(247, 245, 245);
+    padding: 8px;
+}
+.lists{
+    display: flex;
+    gap: 25px;
+}
+.heads img{
+    width: 35px;
+    height: 40px;
+}
+.heads button{
+    background-color: rgb(77, 74, 74);
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    width: 100px;
+    height: 40px;
+    color: white;
+    font-size: large;
+    font-weight: 550;
+}
+.ask{
+    display: flex;
+    justify-content: space-around;
+}
+.ask .your{
+    font-size: 45px;
+}
+.add{
+    font-size: large;
+    color: gray;
+    font-weight: 550;
+}
+.ask button{
+    padding: 11px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    background-color: orangered;
+    font-size: large;
+    font-weight: 550;
+}
+.ship{
+    display: flex;
+    gap: 25px;
+}
+.ask{
+    margin-top: 50px;
+}
+.shop .see{
+    font-size: 35px;
+    font-weight: 550;
+}
+.shop .saw{
+    font-size: large;
+    font-weight: 550;
+    color: gray;
+    margin-top: -25px;
+}
+.shop{
+    text-align: center;
+    padding: 8px;
+    background-color: rgb(248, 246, 246);
+    margin-top: 50px;
+}
+.modern p{
+    background-color: white;
+    position: relative;
+    top: -185px;
+    left: 1px;
+    padding: 20px;
+    width: 250px;
+    color: white;
+    background: rgba(0,0,0,0.2);
+    font-size: large;
+    text-align: center;
+    font-weight: 550;
+}
+.origin{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+
+.modern img{
+    width: 300px;
+    height: 250px;
+}
+.rectangle img{
+    width: 100%;
+}
+.offer{
+    font-size: 45px;
+    font-weight: 650;
+    color: maroon;
+    position: absolute;
+    top: 1280px;
+    left: 650px;
+}
+.area{
+    position: relative;
+    top: -150px;
+    font-weight: 550;
+    left: 2px;
+}
+.dress{
+    display: flex;
+    justify-content: space-between;
+    width: 250px;
+    font-size: large;
+    font-weight: 550;
+}
+.dress img{
+    width: 20px;
+    height: 20px;
+}
+.dress button{
+    padding: 8px;
+    background-color: salmon;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: large;
+    margin-top: -5px;
+}
+.news{
+    text-align: center;
+}
+.subtn{
+    text-align: center;
+}
+.subtn input{
+    padding: 13px;
+}
+.subtn button{
+    padding: 12px;
+    background-color: salmon;
+    border: none;
+    color: white;
+    font-size: large;
+    margin-left: -4px;
+}
+footer{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 80px;
+    background-color: rgb(45, 36, 36);
+    color: white;
+}
+footer p{
+    color: gray;
+    line-height: 15px;
+}
+.boys img{
+    width: 250px;
+    height: 250px;
+}
+.dressone{
+    display: flex;
+    justify-content: space-between;
+    width: 250px;
+}
+.wear{
+    line-height: 1px;
+}
+.originone{
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+}
+.backbtn{
+    text-align: center;
+}
+.backbtn button{
+    padding: 11px;
+    margin-top: 50px;
+    border: none;
+    background-color: salmon;
+    font-size: large;
+    color: white;
+    border-radius: 8px;
+}
+.contactus{
+    width: 600px;
+    border: 1px solid gray;
+    padding: 22px;
+    border-radius: 11px;
+}
+.check{
+    text-align: center;
+}
+.submitbtn button{
+    background-color: rgb(49, 49, 234);
+    border: none;
+    padding: 20px;
+    width: 500px;
+    border-radius: 15px;
+    font-size: large;
+    font-weight: 550;
+}
+.submitbtn{
+    text-align: center;
+    
+}
+.fast{
+    padding-left: 450px;
+}
+.mild{
+    display: grid;
+    grid-template-columns: 250px 1fr; /* Sidebar + Main */
+    gap: 30px;
+    padding: 20px;
+    align-items: start;
+}
+.most {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 12px;
+    height: fit-content;
+}
+.product{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.most button{
+    
+    width: 50px;
+    height: 50px;
+}
+.great{
+    display: flex;
+    justify-content: space-around;
+}
+.quality img{
+    width: 500px;
+}
+.quality{
+    padding-left: 470px;
+}
+.brand{
+    width: 850px;
+    padding-left: 320px;
+    font-size: larger;
+}
+.price{
+    width: 500px;
+}
+.subtotal{
+    display: flex;
+    justify-content: space-around;
+}
+.phones table{
+    border-collapse: collapse;
+}
+.phones td{
+    border: 2px solid gray;
+    padding: 8px;
+}
+.noise{
+    display: flex;
+    gap: 20px;
+}
+.noise img{
+    width: 20px;
+    height: 20px;
+    margin-top: 10px;
+}
+.phones{
+    display: flex;
+    justify-content: space-around;
+}
+.noise table{
+    border-collapse: collapse;
+}
+.noise td{
+    border: 2px solid gray;
+    padding: 8px;
+}
+.phonesone{
+    display: flex;
+    gap: 115px;
+}
+.crops{
+    padding-left: 52px;
+}
+.title {
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-bottom: 30px;
+  width: 610px;
+  padding-left: 320px;
+}
+
+.step {
+  color: gray;
+  font-size: 14px;
+
+}
+
+.step.active {
+  color: red;
+  font-weight: bold;
+}
+
+/* Layout */
+.checkout-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 20px;
+}
+
+/* Form Section */
+.form-section {
+  width: 500px;
+}
+
+.form-section h3 {
+  margin: 20px 0 10px;
+  font-size: 15px;
+}
+
+.input-box {
+  margin-bottom: 15px;
+}
+
+.input-box label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid lightgray;
+  border-radius: 4px;
+}
+
+/* Row Inputs */
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+.row .input-box {
+  flex: 1;
+}
+
+/* Radio Buttons */
+.radio-group label {
+  display: block;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* Promo */
+.promo {
+  display: flex;
+}
+
+.promo input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid lightgray;
+}
+
+.promo button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+}
+
+/* Button */
+.pay-btn {
+  width: 200px;
+  display: block;
+  margin: 25px auto;
+  background: blue;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Summary Section */
+.summary-section {
+  width: 280px;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.product img {
+  border-radius: 5px;
+}
+
+.price-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.total {
+  font-weight: bold;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Steps */
+.steps{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.step{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #222;
+}
+
+.circle{
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ff5b5b;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.gray{
+  background: #e0e0e0;
+  color: #777;
+}
+
+.gray-text{
+  color: #777;
+}
+
+.line{
+  width: 90px;
+  height: 2px;
+  background: #e0e0e0;
+}
+
+.active-line{
+  background: #ff5b5b;
+}
+
+/* Main Container */
+.container{
+  width: 900px;
+  max-width: 95%;
+  background: #fff;
+  padding: 30px 300px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 12px rgba(0,0,0,0.1);
+  text-align: center;
+
+}
+
+.container h2{
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* Payment Box */
+.payment-box{
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: center;
+}
+
+/* Left */
+.left{
+  width: 45%;
+  text-align: left;
+}
+
+.card{
+  width: 250px;
+  height: 150px;
+  border-radius: 12px;
+  background: linear-gradient(135deg,#0a2fff,#0025b7);
+  padding: 18px;
+  color: #fff;
+  position: relative;
+}
+
+.chip{
+  width: 45px;
+  height: 30px;
+  background: gold;
+  border-radius: 5px;
+  margin-bottom: 18px;
+}
+
+.card-number{
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.card-name{
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.card-exp{
+  position: absolute;
+  bottom: 15px;
+  right: 18px;
+  font-size: 12px;
+}
+
+.amount{
+  margin-top: 25px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.amount .label{
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.amount .price{
+  color: #ff5b5b;
+  font-weight: bold;
+}
+
+/* Right */
+.right{
+  width: 55%;
+  text-align: left;
+}
+
+.form-group{
+  margin-bottom: 15px;
+}
+
+label{
+  font-size: 13px;
+  display: block;
+  margin-bottom: 5px;
+}
+
+input{
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+.row{
+  display: flex;
+  gap: 15px;
+}
+
+.small{
+  width: 50%;
+}
+
+/* Buttons */
+.buttons{
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.btn{
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cancel{
+  background: #fff;
+  border: 1px solid #8aa4ff;
+  color: #333;
+}
+
+.pay{
+  background: #ff5b5b;
+  color: #fff;
+}
+
+/* Back Button */
+.back-btn{
+  margin-top: 35px;
+}
+
+.back-btn button{
+  background: #ff5b5b;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.thank {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ff5b5b;
+  color: white;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.line {
+  width: 90px;
+  height: 2px;
+  background: #ff5b5b;
+}
+
+/* Main Container */
+.container {
+  width: 600px;
+  max-width: 95%;
+  margin: auto;
+}
+
+/* Success Icon */
+.success-icon {
+  width: 55px;
+  height: 55px;
+  margin: auto;
+  background: #18b46b;
+  color: white;
+  font-size: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h2 {
+  margin-top: 15px;
+}
+
+.msg {
+  font-size: 13px;
+  color: gray;
+  margin: 10px 0 25px;
+}
+
+/* Summary Box */
+.summary-box {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 18px;
+  text-align: left;
+}
+
+.summary-box h3 {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* Items */
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.item img {
+  border-radius: 6px;
+}
+
+.details {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.details p {
+  font-size: 13px;
+}
+
+.details small {
+  font-size: 11px;
+  color: gray;
+}
+
+.price {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* Bill */
+.bill p {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin: 6px 0;
+}
+
+.total {
+  font-weight: bold;
+  font-size: 13px;
+}
+
+/* Next Steps */
+.next {
+  margin-top: 25px;
+}
+
+.next h4 {
+  margin-bottom: 8px;
+}
+
+.next p {
+  font-size: 12px;
+  color: gray;
+  margin: 5px 0;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  border: none;
+}
+
+.primary {
+  background: #1e56ff;
+  color: white;
+}
+
+.outline {
+  border: 1px solid #1e56ff;
+  background: white;
+  color: #1e56ff;
+}
+
+/* Heading */
+.order-container {
+  width: 450px;
+  margin: auto;
+}
+
+/* Title */
+.order-title {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+/* Card Box */
+.order-card {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 20px;
+}
+
+/* Delivery Section */
+.order-small-title {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.order-delivery-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-light-text {
+  font-size: 12px;
+  color: gray;
+}
+
+.order-date {
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+.order-truck {
+  font-size: 26px;
+}
+
+/* Progress Bar */
+.order-progress-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0 20px;
+}
+
+.order-progress-bar {
+  flex: 1;
+  height: 5px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.order-progress-fill {
+  width: 70%;
+  height: 100%;
+  background: #f87171;
+}
+
+.order-percent {
+  font-size: 12px;
+  color: gray;
+}
+
+/* Steps */
+.order-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.order-step {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.order-step h3 {
+  font-size: 14px;
+}
+
+.order-step p {
+  font-size: 12px;
+  color: gray;
+  margin-top: 3px;
+}
+
+/* Icons */
+.order-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.order-active {
+  background: black;
+  color: white;
+}
+
+.order-inactive {
+  background: #d1d5db;
+  color: white;
+}
+
+/* Help Box */
+.order-help-box {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-help-box h3 {
+  font-size: 14px;
+}
+
+.order-help-box p {
+  font-size: 12px;
+  color: gray;
+  margin-top: 5px;
+  width: 250px;
+}
+
+/* Support Button */
+.order-support-btn {
+  border: 1px solid gray;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.order-support-btn:hover {
+  background: #f3f4f6;
+}
+
+ .top-tabs {
+      padding: 15px 25px;
+      font-size: 23px;
+    }
+
+    .top-tabs a {
+      text-decoration: none;
+      color: gray;
+      margin-right: 12px;
+    }
+
+    .top-tabs a.active {
+      color: red;
+      font-weight: bold;
+    }
+
+    /* ===== Main Layout ===== */
+    .main-layout {
+      display: flex;
+      gap: 150px;
+      padding: 20px 25px;
+      font-size: 23px;
+    }
+
+    /* ===== Sidebar ===== */
+    .sidebar {
+      width: 200px;
+    }
+
+    .sidebar h3 {
+      font-size: 23px;
+      margin-bottom: 10px;
+      font-weight: bold;
+
+    }
+
+    .sidebar ul {
+      list-style: none;
+      margin-bottom: 25px;
+    }
+
+    .sidebar ul li {
+      padding: 8px 10px;
+      font-size: 23px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .sidebar ul li.selected {
+      background: lightgray;
+      font-weight: bold;
+    }
+
+    /* ===== Sizes Section ===== */
+    .sizes {
+      display: grid;
+      grid-template-columns: repeat(2, 50px);
+      gap: 10px;
+    }
+
+    .sizes button {
+      padding: 8px;
+      border: 1px solid gray;
+      background: white;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    .sizes button:hover {
+      background: #f3f3f3;
+    }
+
+    /* ===== Products Grid ===== */
+    .products {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    /* ===== Product Card ===== */
+    .product-card {
+      width: 160px;
+    }
+
+    .product-card img {
+      object-fit: cover;
+      border-radius: 6px;
+    }
+.imgbox img{
+  width: 350px;
+  height: 250px;
+}
+    .product-card h4 {
+      font-size: 12px;
+      margin-top: 6px;
+    }
+
+    .product-card p {
+      font-size: 11px;
+      color: gray;
+      margin: 2px 0;
+    }
+
+    .product-card span {
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    /* ===== Back Button ===== */
+    .back-btn {
+      text-align: center;
+      margin: 35px 0;
+    }
+
+    .back-btn button {
+      padding: 10px 25px;
+      background: salmon;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .back-btn button:hover {
+      background: orangered;
+    }
+
+    .modern:hover {
+    transform: scale(1.1);   /* zoom */
+    z-index: 10;            /* come front */
+}
+.modern:hover p {
+    opacity: 0;        /* invisible */
+    visibility: hidden;
+}
+.imgbox {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Product Image */
+.imgbox img {
+  width: 100%;
+  display: block;
+}
+
+/* Buy Button */
+.buybtn {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  background: salmon;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 14px;
+
+  opacity: 0;
+  transition: 0.3s ease;
+  z-index: 20; /* ✅ Must be higher */
+}
+
+/* Show button only on hover */
+.imgbox:hover .buybtn {
+  opacity: 1;
+}
+
+/* Heart Icon */
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: white;
+  color: red;
+  padding: 6px 8px;
+  border-radius: 50%;
+  font-size: 16px;
+
+  opacity: 0;
+  transition: 0.3s ease;
+  z-index: 20;
+}
+
+.imgbox:hover .heart {
+  opacity: 1;
+}
+
+/* Hover Overlay Effect */
+.imgbox::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+/* Hover Effects */
+.imgbox:hover::after {
+    opacity: 1;
+}
+
+.imgbox:hover img {
+    transform: scale(1.05);
+}
+
+.imgbox:hover .heart {
+    opacity: 1;
+}
+
+.imgbox:hover .buybtn {
+    opacity: 1;
+}
+.product-page {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-top: 40px;
+}
+
+/* Image */
+.product-image img {
+  width: 220px;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* Product Details */
+.product-details {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.product-details h2 {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: gray;
+}
+
+.price {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+/* Sizes */
+.size-title {
+  margin-top: 25px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.sizes {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.sizes button {
+  border: 1px solid gray;
+  padding: 5px 10px;
+  font-size: 11px;
+  cursor: pointer;
+  border-radius: 3px;
+  background: white;
+}
+
+.sizes button:hover {
+  background: black;
+  color: white;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.cart-btn {
+  border: 1px solid gray;
+  padding: 8px 15px;
+  font-size: 11px;
+  border-radius: 5px;
+  cursor: pointer;
+  background: white;
+}
+
+.buy-btn {
+  background: salmon;
+  border: none;
+  padding: 8px 25px;
+  font-size: 11px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Rating */
+.rating {
+  margin-left: 60px;
+  margin-top: 20px;
+}
+
+.rating span {
+  color: gold;
+}
+
+/* Product Details Section */
+.info-section {
+  margin-left: 60px;
+  margin-top: 25px;
+}
+
+.info-section h4 {
+  font-size: 12px;
+}
+
+.info-section p {
+  font-size: 11px;
+  width: 300px;
+  color: gray;
+}
+
+/* Review Section */
+.review-section {
+  margin-left: 60px;
+  margin-top: 30px;
+}
+
+.review-section h4 {
+  font-size: 12px;
+}
+
+.review-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.profile {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: lightgray;
+}
+
+.review-box h5 {
+  margin: 0;
+  font-size: 11px;
+}
+
+.review-box p {
+  margin: 3px 0;
+  font-size: 10px;
+  color: gray;
+}
+
+.stars {
+  color: gold;
+  font-size: 12px;
+}
+.fancy{
+  padding-left: 280px;
+}
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* Popup Box */
+.login-popup {
+  width: 750px;
+  height: 480px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.3);
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  font-size: 22px;
+  cursor: pointer;
+  color: gray;
+}
+
+/* Left Form */
+.login-form {
+  flex: 1;
+  padding: 50px;
+  text-align: center;
+}
+
+.login-form h2 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.subtext {
+  font-size: 12px;
+  color: gray;
+  margin-bottom: 25px;
+}
+
+/* Input Boxes */
+.login-input input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  background: #f2f2f2;
+  border-radius: 6px;
+  outline: none;
+}
+
+/* Login Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: salmon;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Divider */
+.divider {
+  margin: 25px 0;
+  position: relative;
+}
+
+.divider span {
+  font-size: 11px;
+  color: gray;
+  background: white;
+  padding: 0 10px;
+}
+
+.divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: #ddd;
+  z-index: -1;
+}
+
+/* ✅ Social Buttons */
+.social-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Social Icon */
+.social-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Right Image */
+.login-image {
+  flex: 1;
+}
+
+.login-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.overlay {
+  display: none;
+}
+.sizes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* ✅ 2 columns */
+  gap: 10px; /* space between buttons */
+  margin-top: 10px;
+}
+.welcome-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  display: none;
+}
+
+/* Popup Box */
+.welcome-box {
+  width: 420px;
+  padding: 40px;
+  text-align: center;
+  position: relative;
+  border-radius: 15px;
+}
+
+/* Close Button */
+.close-welcome {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 22px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Heading */
+.welcome-box h1 {
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.welcome-box h3 {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+/* Subtitle */
+.subtext {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: gray;
+}
+
+/* Mobile Input Box */
+.mobile-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid lightgray;
+  border-radius: 12px;
+  padding: 12px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.mobile-input span {
+  font-size: 14px;
+  padding-right: 10px;
+  border-right: 1px solid lightgray;
+  margin-right: 10px;
+}
+
+.mobile-input input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+}
+
+/* Email Link */
+.email-link {
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+/* Captcha Text */
+.captcha-text {
+  font-size: 11px;
+  color: gray;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+.captcha-text a {
+  color: black;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* Continue Button */
+.continue-btn {
+  width: 150px;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: #ff6b5a;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.continue-btn:hover {
+  background: #ff4a35;
+}
+.heads a{
+  text-decoration: none;
+  color: black;
+  font-weight: 550;
+}
+a{
+   text-decoration: none;
+  color: black;
+  font-weight: 550;
+}
+.qty-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qty-box button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid gray;
+  background: white;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.qty-box span {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* One Row */
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Radio Button Perfect Center */
+.payment-option input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  margin: 0;   /* removes extra default margin */
+  cursor: pointer;
+}
+
+/* Label Content Row */
+.payment-option label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+/* Icon Size */
+.payment-option img {
+  width: 22px;
+  height: 22px;
+}
+
+/* Text Style */
+.payment-option span {
+  font-size: 22px;
+  font-weight: 600;
+}
